@@ -1,245 +1,131 @@
 [
   {
-    "id": "angka-optik",
-    "number": 1,
-    "title": "Dasar angka optik",
-    "summary": "Kenali urutan angka lensa dalam langkah seperempat dioptri.",
-    "intro": "Pada banyak resep kacamata, nilai kekuatan lensa ditulis dalam langkah 0.25 dioptri. Kita mulai dengan melihat pola, bukan menghafal rumus.",
-    "points": [
-      
-      
-        "0.25 berarti seperempat. Bayangkan satu angka penuh dibagi menjadi empat bagian: 0.25.",
-        "0.50 berarti setengah. Jadi, 0.25 → 0.50 adalah dua langkah.",
-        "0.75 berarti tiga perempat. Jadi, 0.25 → 0.50 → 0.75 adalah tiga langkah.",
-        "1.00 berarti satu penuh. Jadi, 0.25 → 0.50 → 0.75 → 1.00 adalah empat langkah.",
-        "Setiap kenaikan satu tingkat bernilai 0.25.",
-        "Urutan dasar adalah 0.25 → 0.50 → 0.75 → 1.00.",
-        "25 adalah cara mudah menyebut satu langkah 0.25.",
-        "50 berarti dua langkah, 75 berarti tiga langkah, dan 100 berarti empat langkah.",
-        "Sepertiga tidak digunakan dalam urutan tangga 0.25.",
-        "Tanda plus atau minus harus tetap dibaca bersama angkanya."
-      
-      
-    ],
-    "example": "Mulai dari 1.50: 1.50 → 1.75 → 2.00 → 2.25. Ada tiga langkah, jadi perubahan nilainya 3 × 0.25 = 0.75 dioptri.",
-    "caution": "Latihan urutan membantu menghitung selisih, tetapi jangan mengubah angka resep pelanggan berdasarkan latihan ini."
-  },
-  {
-    "id": "minus-plus",
-    "number": 2,
-    "title": "Minus dan plus",
-    "summary": "Memahami tanda positif dan negatif serta perubahan angka.",
-    "intro": "Tanda plus dan minus adalah bagian dari nilai resep. Saat membandingkan dua resep, baca tandanya dahulu, lalu lihat besar nilainya.",
-    "points": [
-      "Nilai minus ditulis dengan tanda −, contohnya −1.00.",
-      "Nilai plus ditulis dengan tanda +, contohnya +1.00.",
-      "Dari −1.00 ke −1.50, kekuatan minus menjadi lebih besar; perubahan besar nilainya 0.50 dioptri.",
-      "Dari −2.00 ke −1.75, nilai numeriknya bergerak mendekati nol. Jangan menyebutnya perubahan resep tanpa melihat konteks lengkap."
-    ],
-    "example": "−1.00 → −1.25 → −1.50. Ada dua langkah 0.25; besar perubahan kekuatan minus adalah 0.50 dioptri.",
-    "caution": "Perubahan resep harus dinilai oleh tenaga profesional yang berwenang. Jangan menyimpulkan kondisi mata pelanggan hanya dari angka."
-  },
-  {
-    "id": "selisih-ukuran",
-    "number": 3,
-    "title": "Menghitung selisih ukuran",
-    "summary": "Gunakan tangga angka untuk menghitung banyaknya langkah 0.25.",
-    "intro": "Jadikan nilai awal sebagai patokan. Bergerak satu per satu sampai angka tujuan, lalu hitung jumlah langkah.",
-    "points": [
-      "Catat nilai awal dan nilai akhir beserta tandanya.",
-      "Untuk angka positif yang naik dari 1.50 ke 2.25: hitung 1.50 → 1.75 → 2.00 → 2.25.",
-      "Tiga langkah berarti 3 × 0.25 = 0.75 dioptri.",
-      "Untuk nilai negatif atau perubahan tanda, tuliskan garis bilangan bertanda dan jangan mengabaikan tanda."
-    ],
-    "example": "3.50 ke 2.75 bergerak turun: 3.50 → 3.25 → 3.00 → 2.75. Ada tiga langkah dengan selisih besar 0.75.",
-    "caution": "Selisih angka tidak dengan sendirinya menjelaskan apakah penglihatan seseorang membaik atau memburuk."
-  },
-  {
-    "id": "sph",
-    "number": 4,
-    "title": "SPH",
-    "summary": "Kenali kolom spherical pada resep kacamata.",
-    "intro": "SPH adalah singkatan dari sphere. Kolom ini mencatat kekuatan sferis lensa dan biasanya memiliki tanda plus atau minus.",
-    "points": [
-      "SPH dapat berisi nilai positif, negatif, atau plano (tanpa kekuatan sferis).",
-      "Baca angka dan tanda bersama-sama, misalnya −1.50 atau +2.00.",
-      "SPH berbeda dari CYL; keduanya adalah kolom yang berbeda pada resep."
-    ],
-    "example": "Pada resep dengan SPH −1.50, staf dapat membantu membaca dan meneruskan angka sesuai resep tertulis. Jangan mengubahnya.",
-    "caution": "Arti resep dan kesesuaiannya perlu dikonfirmasi oleh tenaga profesional bila ada pertanyaan klinis."
-  },
-  {
-    "id": "cyl",
-    "number": 5,
-    "title": "CYL",
-    "summary": "Kenali nilai silinder dan tanda plus atau minusnya.",
-    "intro": "CYL adalah singkatan dari cylinder. Jika tercantum pada resep, nilai ini berkaitan dengan komponen silindris koreksi optik.",
-    "points": [
-      "CYL dapat ditulis bertanda plus atau minus.",
-      "Angka CYL tidak dibaca sendirian: perhatikan juga AXIS yang terkait dengannya.",
-      "CYL dan SPH bukan istilah yang saling menggantikan."
-    ],
-    "example": "Pada resep SPH −1.00, CYL −0.50, AXIS 180, setiap komponen dibaca pada kolomnya masing-masing.",
-    "caution": "Jangan mengonversi tanda CYL atau mengubah resep sendiri. Mintalah bantuan tenaga profesional."
-  },
-  {
-    "id": "axis",
-    "number": 6,
-    "title": "AXIS",
-    "summary": "Pahami AXIS sebagai orientasi sudut, bukan kekuatan lensa.",
-    "intro": "AXIS menunjukkan orientasi komponen CYL pada resep dalam derajat. Angka ini merupakan arah, bukan ukuran minus atau plus.",
-    "points": [
-      "AXIS ditulis dalam derajat dan pada resep kacamata umumnya berada pada rentang 1–180.",
-      "AXIS perlu dibaca bersama CYL.",
-      "Angka AXIS sendiri bukan nilai kekuatan lensa."
-    ],
-    "example": "AXIS 90 dan AXIS 180 menunjukkan orientasi yang berbeda. Jangan menyebut salah satunya lebih kuat hanya berdasarkan angka AXIS.",
-    "caution": "Ikuti format dan angka persis seperti resep. Pertanyaan tentang penyesuaian resep perlu diteruskan ke tenaga profesional."
-  },
-  {
-    "id": "add",
-    "number": 7,
-    "title": "ADD",
-    "summary": "Kenali tambahan kekuatan yang tercantum untuk kebutuhan dekat.",
-    "intro": "ADD adalah singkatan dari addition. Pada resep tertentu, angka ini menyatakan tambahan kekuatan untuk kebutuhan penglihatan dekat.",
-    "points": [
-      "ADD biasanya ditulis sebagai nilai positif.",
-      "ADD merupakan informasi resep tersendiri, bukan pengganti SPH.",
-      "Rancangan lensa dan penerapan angka ADD mengikuti resep serta arahan tenaga profesional."
-    ],
-    "example": "Jika resep mencantumkan ADD +2.00, baca angka tersebut pada kolom ADD sesuai resep—jangan menambahkannya sendiri ke semua kolom.",
-    "caution": "Jangan menghitung atau mengubah resep pelanggan untuk membuat ukuran baru."
-  },
-  {
-    "id": "pd",
-    "number": 8,
-    "title": "PD",
-    "summary": "Pelajari arti PD binocular dan monocular serta pentingnya pencatatan akurat.",
-    "intro": "PD adalah pupillary distance, yaitu jarak antara pusat pupil yang digunakan dalam proses penentuan posisi optik lensa.",
-    "points": [
-      "PD binocular menyatakan jarak pupil kanan ke kiri sebagai satu nilai.",
-      "PD monocular mencatat jarak dari garis tengah wajah ke masing-masing pupil secara terpisah.",
-      "Pengukuran dan pencatatan yang tepat penting dalam pembuatan kacamata.",
-      "Metode pengukuran dan prosedurnya harus mengikuti pelatihan serta kebijakan tempat kerja."
-    ],
-    "example": "Catatan monocular dapat berisi nilai kanan dan kiri, misalnya 31 mm dan 32 mm; jangan otomatis menggantinya dengan satu angka tanpa memastikan instruksi pengukuran.",
-    "caution": "Bila tidak yakin dengan alat, prosedur, atau hasil, minta bantuan petugas terlatih."
-  },
-  {
-    "id": "membaca-resep",
-    "number": 9,
-    "title": "Membaca resep kacamata",
-    "summary": "Latihan mengenali OD, OS, SPH, CYL, AXIS, ADD, dan PD.",
-    "intro": "Resep memiliki beberapa kolom. Baca label kolom dengan teliti dan jangan menukar baris atau tanda.",
-    "points": [
-      "OD umumnya merujuk pada mata kanan dan OS pada mata kiri.",
-      "SPH, CYL, dan AXIS adalah kolom yang berbeda.",
-      "ADD dan PD dicantumkan jika ada pada resep atau instruksi pengukuran.",
-      "Salin resep sesuai dokumen dan konfirmasi bila tulisan tidak terbaca."
-    ],
-    "example": "Baca setiap baris dari label mata ke kolom SPH, CYL, dan AXIS. Setelah itu periksa apakah ADD atau PD tercantum.",
-    "caution": "Jangan menafsirkan resep yang tidak jelas atau menentukan ukuran baru. Tanyakan kepada tenaga profesional."
-  },
-  {
-    "id": "jenis-lensa",
-    "number": 10,
-    "title": "Jenis lensa",
-    "summary": "Kenali single vision, bifokal, dan progresif secara umum.",
-    "intro": "Jenis lensa berbeda dalam rancangan area koreksi. Kebutuhan dan pilihan lensa sebaiknya dibahas berdasarkan resep serta arahan profesional.",
-    "points": [
-      "Single vision memiliki satu kekuatan utama untuk satu kebutuhan jarak sesuai resep.",
-      "Bifokal memiliki dua zona koreksi dengan batas zona yang terlihat pada banyak desain.",
-      "Progresif memiliki perubahan kekuatan bertahap pada zona pandang yang berbeda tanpa garis pemisah yang tampak pada desain umumnya.",
-      "Adaptasi dan kecocokan dapat berbeda pada setiap pemakai."
-    ],
-    "example": "Saat pelanggan bertanya, jelaskan perbedaan desain secara netral lalu tanyakan kebutuhan aktivitas dan arahkan pemilihan berdasarkan resep.",
-    "caution": "Jangan menjanjikan semua orang langsung nyaman dengan desain tertentu."
-  },
-  {
-    "id": "material-index",
-    "number": 11,
-    "title": "Material dan indeks lensa",
-    "summary": "Bandingkan indeks 1.50 hingga 1.74 tanpa menganggap indeks tertinggi selalu terbaik.",
-    "intro": "Indeks bias adalah salah satu karakteristik material lensa. Pilihan indeks dipengaruhi oleh resep, desain, ukuran dan bentuk frame, material, serta pertimbangan lainnya.",
-    "points": [
-      "Pilihan yang umum dibahas dapat mencakup indeks 1.50, 1.56, 1.60, 1.67, dan 1.74.",
-      "Indeks lebih tinggi dapat membantu membuat lensa lebih tipis pada kondisi tertentu, tetapi hasil dipengaruhi banyak faktor.",
-      "Material, berat, desain, biaya, ketersediaan, dan kebutuhan pengguna juga perlu dipertimbangkan.",
-      "Spesifikasi produk dapat berbeda antarprodusen."
-    ],
-    "example": "Jelaskan bahwa indeks 1.67 bukan otomatis pilihan terbaik untuk semua resep atau semua frame. Bandingkan opsi berdasarkan rekomendasi dan spesifikasi produk yang tersedia.",
-    "caution": "Jangan menjanjikan ketebalan tertentu tanpa perhitungan dan informasi produk yang sesuai."
-  },
-  {
-    "id": "coating",
-    "number": 12,
-    "title": "Coating dan teknologi lensa",
-    "summary": "Kenali fungsi serta keterbatasan coating dan fitur lensa.",
-    "intro": "Coating dan fitur lensa memiliki fungsi yang berbeda. Jelaskan manfaat dengan bahasa seimbang dan sesuai spesifikasi produk.",
-    "points": [
-      "Anti-reflective membantu mengurangi pantulan permukaan; kinerja bergantung pada produk.",
-      "Perlindungan UV dan klaim terkait perlu merujuk spesifikasi produk.",
-      "Filter cahaya biru memiliki karakteristik dan bukti manfaat yang berbeda antarproduk; jangan membuat klaim kesehatan berlebihan.",
-      "Scratch resistance membantu ketahanan terhadap goresan, tetapi bukan berarti lensa tidak dapat tergores.",
-      "Hydrophobic membantu air lebih mudah terlepas dari permukaan pada produk tertentu.",
-      "Photochromic berubah tingkat kegelapan berdasarkan kondisi cahaya sesuai karakteristik produk."
-    ],
-    "example": "Pelanggan bertanya tentang lapisan anti-reflektif: jelaskan fungsi mengurangi pantulan dan tetap ingatkan perawatan lensa sesuai petunjuk.",
-    "caution": "Gunakan lembar spesifikasi dan panduan produsen. Hindari klaim bahwa coating menjamin mata lebih sehat atau lensa tidak bisa rusak."
-  },
-  {
-    "id": "pengukuran-frame",
-    "number": 13,
-    "title": "Pengukuran frame",
-    "summary": "Kenali ukuran frame, fitting, dan istilah dasar pengukuran.",
-    "intro": "Ukuran dan bentuk frame memengaruhi kenyamanan serta proses pemasangan lensa. Pengukuran fitting harus dilakukan dengan alat dan prosedur yang tepat.",
-    "points": [
-      "Lens width adalah lebar lensa pada frame.",
-      "Bridge adalah bagian frame yang melintasi area hidung.",
-      "Temple merujuk pada bagian gagang frame.",
-      "Fitting mencakup penyesuaian frame pada pemakai sesuai prosedur.",
-      "Fitting height adalah ukuran vertikal yang digunakan dalam proses pemasangan tertentu, termasuk pada desain progresif."
-    ],
-    "example": "Jika pelanggan merasa frame melorot, dengarkan keluhannya dan minta petugas yang terlatih memeriksa serta menyesuaikan frame.",
-    "caution": "Jangan melakukan penyesuaian yang belum dilatihkan atau berisiko merusak frame maupun melukai pelanggan."
-  },
-  {
-    "id": "simulasi-toko",
-    "number": 14,
-    "title": "Simulasi pekerjaan toko optik",
-    "summary": "Latihan komunikasi, membaca kebutuhan, dan mengetahui kapan harus meminta bantuan.",
-    "intro": "Sales Counter dapat memberi informasi produk, membantu mengikuti proses toko, dan meneruskan pertanyaan yang berada di luar kewenangannya.",
-    "points": [
-      "Dengarkan kebutuhan pelanggan dan tanyakan aktivitas yang ingin didukung kacamatanya.",
-      "Baca resep sesuai dokumen; jangan mengubah atau mendiagnosis.",
-      "Jelaskan fitur produk dengan bahasa sederhana, jujur, dan tidak berlebihan.",
-      "Minta bantuan optometris atau tenaga profesional untuk keluhan penglihatan, perubahan resep, atau ketidaknyamanan yang memerlukan penilaian.",
-      "Tetap tenang: boleh mengatakan akan memastikan informasi sebelum menjawab."
-    ],
-    "example": "Pelanggan tidak nyaman memakai kacamata baru. Dengarkan keluhannya, catat kapan keluhan terjadi, dan arahkan untuk diperiksa oleh petugas profesional sesuai prosedur toko.",
-    "caution": "Jangan mendiagnosis penyebab keluhan atau menyarankan perubahan resep sendiri."
-  },
-  {
     "id": "bab-1-dasar-mata",
-    "number": 15,
-    "title": "Bab 1 — Dasar Mata dan Lensa",
-    "summary": "Kenali kelainan refraksi dan perbedaan lensa plus, minus, serta silinder.",
-    "intro": "Kacamata membelokkan cahaya agar bayangan jatuh tepat di retina.",
+    "number": 1,
+    "title": "Dasar Mata dan Lensa",
+    "summary": "Kenali kelainan refraksi, bentuk lensa, tanda plus-minus, dan satuan dioptri.",
+    "intro": "Kacamata membelokkan cahaya agar bayangan jatuh tepat di retina. Memahami bentuk dan kekuatan lensa membantu kita membaca informasi optik dengan teliti.",
     "sections": [
-      {
-        "type": "paragraph",
-        "text": "Jika bayangan tidak jatuh tepat di retina, penglihatan dapat menjadi buram. Lensa koreksi membantu membelokkan cahaya."
-      },
-      {
-        "type": "image",
-        "src": "Image/modul/Gambar%203.png",
-        "alt": "Perbandingan bentuk lensa plus dan minus serta arah sinar cahaya",
-        "caption": "Gambar 3. Penampang lensa. Garis oranye menunjukkan arah sinar cahaya."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lensa plus tebal di tengah dan tipis di tepi. Lensa minus tipis di tengah dan tebal di tepi."
-      }
+      { "type": "paragraph", "text": "Miopia membuat bayangan jatuh di depan retina dan umumnya dikoreksi dengan lensa minus. Hipermetropia membuat bayangan jatuh di belakang retina dan umumnya dikoreksi dengan lensa plus. Astigmatisme berkaitan dengan kelengkungan yang tidak merata dan dapat melibatkan CYL." },
+      { "type": "table", "headers": ["Kelainan", "Yang terjadi", "Koreksi umum"], "rows": [["Miopia", "Bayangan jatuh di depan retina; benda jauh buram.", "Minus (−), lensa cekung"], ["Hipermetropia", "Bayangan jatuh di belakang retina.", "Plus (+), lensa cembung"], ["Astigmatisme", "Bayangan dapat terdistorsi karena kelengkungan tidak merata.", "Lensa silinder (CYL)"], ["Presbiopia", "Kemampuan fokus dekat menurun seiring usia.", "ADD sesuai resep"]] },
+      { "type": "image", "src": "Image/modul/Gambar%203.png", "alt": "Penampang bentuk lensa plus dan minus serta arah sinar cahaya", "caption": "Gambar 3. Garis oranye menunjukkan arah sinar cahaya." },
+      { "type": "list", "items": ["Lensa plus tebal di tengah dan tipis di tepi.", "Lensa minus tipis di tengah dan tebal di tepi.", "Kekuatan lensa diukur dalam dioptri (D); tanda plus atau minus selalu dibaca bersama angkanya.", "Semakin besar nilai absolut dioptri, semakin kuat kekuatan lensa."] },
+      { "type": "callout", "title": "Batas peran", "text": "Materi ini untuk belajar istilah dan informasi umum. Jangan mendiagnosis atau mengubah resep; teruskan pertanyaan klinis kepada tenaga profesional." }
+    ]
+  },
+  {
+    "id": "bab-2-membaca-resep",
+    "number": 2,
+    "title": "Membaca Resep Kacamata",
+    "summary": "Baca OD/OS dan kolom SPH, CYL, AXIS, ADD, VA, serta PD tanpa menukar tanda atau baris.",
+    "intro": "Resep biasanya memisahkan mata kanan dan kiri serta mencatat kekuatan dan arah lensa di kolom berbeda. Salin data persis seperti dokumen resep.",
+    "sections": [
+      { "type": "table", "headers": ["Istilah", "Arti", "Cara membaca"], "rows": [["OD / OS", "Mata kanan / mata kiri", "Periksa label mata sebelum membaca angka."], ["SPH", "Sphere; kekuatan sferis utama", "Baca nilai dan tanda plus/minus."], ["CYL", "Cylinder; komponen silindris", "Baca bersama AXIS; kosong dapat berarti tidak dicantumkan."], ["AXIS / AX", "Arah silinder dalam derajat", "Umumnya 1–180; bukan kekuatan lensa."], ["ADD", "Tambahan untuk kebutuhan dekat", "Ikuti nilai pada baris ADD sesuai resep."], ["VA", "Visual acuity atau ketajaman penglihatan", "Catatan hasil pemeriksaan, bukan kekuatan lensa."], ["PD", "Jarak antarpupil dalam mm", "Baca nilai sesuai instruksi pengukuran."], ["Distance", "Baris resep penglihatan jauh", "Jangan tertukar dengan baris ADD."]] },
+      { "type": "image", "src": "Image/modul/Gambar%204.png", "alt": "Ilustrasi arah AXIS pada lensa silinder", "caption": "Gambar 4. AXIS menyatakan orientasi komponen CYL." },
+      { "type": "heading", "level": 3, "text": "Contoh membaca" },
+      { "type": "paragraph", "text": "OD −2.50 −1.00 × 180 berarti SPH −2.50 D, CYL −1.00 D, dan AXIS 180 derajat. Jika resep mencantumkan ADD +1.50, baca angka itu pada kolom atau baris ADD." },
+      { "type": "list", "items": ["Pastikan label OD/OS atau kanan/kiri.", "Baca SPH, CYL, dan AXIS pada kolom masing-masing.", "Periksa ADD, VA, dan PD jika tercantum.", "Jika tulisan tidak terbaca, konfirmasi kepada tenaga profesional; jangan menebak atau mengubah resep."] },
+      { "type": "callout", "title": "Transposisi", "text": "Resep silinder dapat ditulis dalam bentuk plus atau minus yang setara. Transposisi hanya dilakukan oleh petugas terlatih sesuai prosedur; jangan mengubah bentuk resep sendiri." }
+    ]
+  },
+  {
+    "id": "bab-3-jenis-material-lensa",
+    "number": 3,
+    "title": "Jenis Lensa, Material, dan Coating",
+    "summary": "Bandingkan rancangan lensa, material, indeks bias, coating, dan lensa precal secara seimbang.",
+    "intro": "Rancangan, material, indeks, dan lapisan adalah aspek berbeda yang dipilih sesuai resep, frame, kebutuhan pemakai, dan spesifikasi produk.",
+    "sections": [
+      { "type": "table", "headers": ["Jenis", "Karakteristik", "Catatan"], "rows": [["Single vision", "Satu kekuatan utama di seluruh lensa.", "Untuk satu kebutuhan jarak sesuai resep."], ["Bifocal", "Dua area koreksi dengan batas yang tampak.", "Tinggi segmen perlu diukur sesuai prosedur."], ["Progresif", "Perubahan kekuatan bertahap tanpa garis pemisah yang tampak.", "PD monokular dan tinggi fitting perlu akurat."]] },
+      { "type": "heading", "level": 3, "text": "Material dan indeks bias" },
+      { "type": "table", "headers": ["Material", "Indeks contoh", "Pertimbangan"], "rows": [["Kaca", "Sekitar 1.52", "Tahan gores, tetapi berat dan dapat pecah."], ["CR-39 / plastik", "1.50", "Ringan dan umum digunakan."], ["Polikarbonat", "1.59", "Tahan benturan pada penggunaan tertentu; karakter produk perlu diperiksa."], ["High index", "1.60 / 1.67 / 1.74", "Dapat membantu ketipisan pada kondisi tertentu; biaya dan hasil bergantung faktor lain."]] },
+      { "type": "list", "items": ["Hard coat membantu ketahanan gores, tetapi bukan berarti lensa tidak dapat tergores.", "Anti-reflective mengurangi pantulan sesuai kinerja produk.", "Blue-cut, UV, photochromic, hydrophobic, dan oleophobic memiliki karakteristik sesuai spesifikasi masing-masing.", "Precal adalah lensa stok jadi dengan rentang terbatas; lensa Rx dibuat berdasarkan resep khusus.", "Cocokkan klaim dan ketersediaan dengan katalog produsen atau distributor."] },
+      { "type": "image", "src": "Image/modul/Gambar%208.png", "alt": "Ilustrasi lensa bulat uncut atau precal", "caption": "Gambar 8. Lensa bulat uncut sebelum dibentuk mengikuti frame." },
+      { "type": "callout", "title": "Jelaskan dengan jujur", "text": "Indeks tertinggi atau coating tertentu tidak otomatis menjadi pilihan terbaik bagi semua orang. Hindari klaim kesehatan atau janji ketebalan tanpa data produk dan perhitungan." }
+    ]
+  },
+  {
+    "id": "bab-4-ukuran-frame",
+    "number": 4,
+    "title": "Ukuran dan Tipe Frame",
+    "summary": "Pahami ukuran A, B, DBL, ED, Frame PD, dan perbedaan full-rim, semi-rimless, serta rimless.",
+    "intro": "Ukuran yang tercetak pada temple dan bentuk frame membantu proses pemilihan serta pembuatan lensa. Pengukuran harus mengikuti alat dan prosedur yang tepat.",
+    "sections": [
+      { "type": "image", "src": "Image/modul/Gambar%201.png", "alt": "Diagram ukuran frame tampak depan", "caption": "Gambar 1. Contoh kode ukuran dan ukuran frame tampak depan." },
+      { "type": "table", "headers": ["Kode", "Arti", "Kegunaan"], "rows": [["A", "Lebar horizontal lubang lensa pada box.", "Membantu menghitung Frame PD dan decentration."], ["B", "Tinggi vertikal lubang lensa pada box.", "Penting untuk ruang fitting, terutama progresif."], ["DBL", "Jarak antara dua lensa atau lebar bridge.", "Frame PD = A + DBL."], ["ED", "Effective Diameter; diameter efektif bentuk lensa.", "Membantu menentukan diameter blank minimum."], ["Temple", "Panjang gagang frame.", "Bagian ukuran yang tercetak pada temple."]] },
+      { "type": "image", "src": "Image/modul/Foto%202.png", "alt": "Pengukuran frame pada wajah termasuk A, B, DBL dan tinggi pupil", "caption": "Foto 2. A dan B diukur pada box; posisi pupil dan tinggi juga perlu dicatat." },
+      { "type": "list", "items": ["Full-rim mengelilingi lensa; umumnya menggunakan bevel.", "Semi-rimless memakai senar pada alur lensa (groove).", "Rimless memasang lensa dengan baut dan lubang (drill).", "Bentuk lensa tidak selalu persegi; ukuran box membatasi lebar dan tingginya."] },
+      { "type": "callout", "title": "Contoh kode", "text": "Pada kode 52–18–140, A = 52 mm, DBL = 18 mm, dan panjang temple = 140 mm. Ikuti penandaan pada frame yang sedang diperiksa." }
+    ]
+  },
+  {
+    "id": "bab-5-ukuran-pasien",
+    "number": 5,
+    "title": "Ukuran Pasien: PD, PV, dan SH",
+    "summary": "Kenali jarak pupil dan ukuran tinggi yang digunakan dalam pemasangan lensa.",
+    "intro": "PD dan ukuran tinggi membantu menempatkan area optik lensa terhadap pemakai. Ukur dengan frame yang sudah disetel dan prosedur kerja yang berlaku.",
+    "sections": [
+      { "type": "table", "headers": ["Istilah", "Arti", "Catatan"], "rows": [["PD binokular", "Jarak antara pupil kanan dan kiri.", "Dicatat sebagai satu nilai dalam mm."], ["PD monokular / DNP", "Jarak tiap pupil dari garis tengah hidung.", "Mencatat sisi kanan dan kiri terpisah."], ["PV / ALT", "Tinggi pupil pada lensa.", "Ukur saat frame terpasang dan disetel."], ["SH", "Segment height atau tinggi fitting.", "Bifocal: tinggi segmen; progresif: tinggi fitting sesuai desain." ]] },
+      { "type": "image", "src": "Image/modul/Gambar%207.png", "alt": "Diagram tinggi pupil PV dan tinggi segmen SH", "caption": "Gambar 7. Ilustrasi tinggi pupil dan tinggi segmen." },
+      { "type": "list", "items": ["PD monokular dapat lebih sesuai bila wajah tidak simetris.", "Gunakan pupilometer atau alat ukur yang disetujui dan ikuti pelatihan.", "Tinggi fitting progresif harus mengikuti rekomendasi desain dan produsen.", "Catat hasil saat pengukuran; jangan mengandalkan ingatan."] },
+      { "type": "callout", "title": "Periksa istilah", "text": "Singkatan PV dapat digunakan berbeda antarformulir atau laboratorium. Pastikan arti kolom pada form yang digunakan sebelum memasukkan data." }
+    ]
+  },
+  {
+    "id": "bab-6-pemilihan-lensa",
+    "number": 6,
+    "title": "Memilih Lensa dari Resep dan Frame",
+    "summary": "Ikuti alur membandingkan resep kanan-kiri, material, ketersediaan stok, serta ukuran frame.",
+    "intro": "Pilihan lensa bergantung pada resep kedua mata, ukuran dan bentuk frame, desain, ketersediaan produk, dan arahan tenaga profesional.",
+    "sections": [
+      { "type": "image", "src": "Image/modul/Gambar%209.png", "alt": "Diagram alur memilih lensa berdasarkan resep kanan dan kiri", "caption": "Gambar 9. Alur pemilihan lensa dari resep kanan-kiri." },
+      { "type": "heading", "level": 3, "text": "Angka bantu untuk diskusi teknis" },
+      { "type": "list", "items": ["Jika prosedur mengharuskan bentuk silinder minus, pastikan resep ditangani petugas terlatih.", "SE (spherical equivalent) = SPH + (CYL / 2), sebagai angka bantu perbandingan.", "Untuk CYL minus, meridian terkuat dapat dihitung sebagai SPH + CYL.", "Periksa kanan dan kiri secara terpisah lalu pertimbangkan mata dengan kebutuhan lebih kuat.", "Kombinasi resep, indeks, desain, ED, dan decentration memengaruhi perkiraan ketebalan."] },
+      { "type": "table", "headers": ["Pemeriksaan", "Yang dilakukan"], "rows": [["Material dan desain", "Pertimbangkan kedua mata bersama-sama dan spesifikasi katalog."], ["Precal atau Rx", "Pastikan semua nilai resep berada dalam rentang stok yang sah; bila tidak, ikuti prosedur pemesanan Rx."], ["Diameter blank", "Bandingkan MBS = ED + 2 × decentration + 2 mm dengan diameter tersedia."], ["Perbedaan kanan-kiri", "Bila perbedaan besar atau menimbulkan kekhawatiran, minta penilaian tenaga profesional."]] },
+      { "type": "image", "src": "Image/modul/Gambar%2010.png", "alt": "Ilustrasi perkiraan ketebalan tepi lensa", "caption": "Gambar 10. Ketebalan dipengaruhi power, indeks, bentuk, dan ukuran lensa." },
+      { "type": "callout", "title": "Contoh edukasi, bukan janji", "text": "Perhitungan ketebalan dalam modul merupakan perkiraan. Jangan menjanjikan ketebalan atau merekomendasikan perubahan resep tanpa informasi produk dan pemeriksaan yang sesuai." }
+    ]
+  },
+  {
+    "id": "bab-7-faset",
+    "number": 7,
+    "title": "Faset (Edging)",
+    "summary": "Pelajari istilah tepi lensa, urutan kerja, decentration, MBS, dan pemeriksaan akhir.",
+    "intro": "Faset membentuk tepi lensa agar sesuai dengan frame. Pekerjaan mesin dan pengukuran harus dilakukan oleh petugas terlatih mengikuti prosedur keselamatan.",
+    "sections": [
+      { "type": "image", "src": "Image/modul/Gambar%205.png", "alt": "Jenis tepi lensa hasil faset", "caption": "Gambar 5. Contoh penampang jenis tepi hasil faset." },
+      { "type": "table", "headers": ["Tepi", "Penggunaan umum", "Gambaran"], "rows": [["Bevel", "Full-rim", "Tepi berbentuk V masuk ke alur frame."], ["Flat", "Beberapa full-rim", "Tepi rata sesuai kebutuhan desain."], ["Groove", "Semi-rimless", "Alur untuk senar nylon."], ["Drill", "Rimless", "Lubang untuk pemasangan baut." ]] },
+      { "type": "heading", "level": 3, "text": "Urutan pemeriksaan dan kerja" },
+      { "type": "list", "items": ["Pastikan resep, frame, dan data pasien lengkap.", "Verifikasi lensa dan tandai pusat optik serta AXIS menggunakan alat yang sesuai.", "Trace bentuk frame dan konfirmasi data ukuran.", "Masukkan data, material, dan jenis tepi sesuai prosedur edger.", "Lakukan blocking, proses faset, trial fit, dan finishing secara aman.", "Periksa kembali kekuatan, posisi, axis, kecocokan frame, dan kenyamanan sebelum serah terima."] },
+      { "type": "image", "src": "Image/modul/Gambar%202.png", "alt": "Diagram ED, PD dan pergeseran pusat optik", "caption": "Gambar 2. Hubungan ukuran frame, PD, dan decentration." },
+      { "type": "table", "headers": ["Rumus", "Keterangan"], "rows": [["Frame PD = A + DBL", "Jarak antarpusat box frame."], ["Decentration per mata = (Frame PD − PD pasien) / 2", "Arah dan nilai harus dipastikan sesuai konfigurasi pengukuran."], ["MBS = ED + 2 × decentration + 2 mm", "Perkiraan ukuran blank minimum dengan ruang aman."], ["Prentice: Δ = dec (cm) × D", "Perkiraan prisma akibat pergeseran pusat optik." ]] },
+      { "type": "callout", "title": "Keselamatan", "text": "Jangan mengoperasikan lensometer, blocker, atau edger tanpa pelatihan dan pengawasan yang diwajibkan. Kesalahan ukuran atau AXIS dapat mengganggu kenyamanan dan hasil optik." }
+    ]
+  },
+  {
+    "id": "bab-8-kesalahan-tips",
+    "number": 8,
+    "title": "Sebab-Akibat, Kesalahan Umum, dan Tips",
+    "summary": "Hubungkan kesalahan pengukuran, pilihan, dan proses dengan dampaknya serta langkah pencegahan.",
+    "intro": "Pemeriksaan berulang dan pencatatan yang rapi membantu mencegah pekerjaan ulang. Jika ada keluhan penglihatan, teruskan penilaian kepada petugas profesional.",
+    "sections": [
+      { "type": "table", "headers": ["Masalah", "Dampak yang mungkin", "Pencegahan"], "rows": [["PD tidak tepat", "Posisi optik tidak sesuai dan dapat menimbulkan ketidaknyamanan.", "Ukur dan verifikasi sesuai prosedur; gunakan PD monokular bila diperlukan."], ["AXIS meleset", "Penglihatan dapat terasa tidak tajam atau tidak nyaman.", "Tandai dengan lensometer dan periksa kembali setelah proses."], ["Tinggi fitting tidak sesuai", "Area pandang dekat atau jauh dapat terasa tidak pas.", "Setel frame lebih dahulu lalu ukur mengikuti desain lensa."], ["Lensa kanan-kiri tertukar", "Penglihatan tidak sesuai resep.", "Beri label sisi dan lakukan pemeriksaan final."], ["Blank terlalu kecil", "Bentuk lensa mungkin tidak menutup frame.", "Hitung MBS sebelum memilih diameter."], ["Fit terlalu ketat atau longgar", "Frame/lensa berisiko rusak, bergeser, atau tidak nyaman.", "Lakukan trial fit dan penyesuaian bertahap tanpa memaksa."]] },
+      { "type": "list", "items": ["Setel frame di wajah sebelum pengukuran fitting.", "Catat data segera pada formulir yang benar.", "Jelaskan pilihan dengan 2–3 opsi berdasarkan spesifikasi dan kebutuhan.", "Bersihkan permukaan dan gunakan pelindung yang sesuai untuk menghindari kerusakan coating.", "Jangan menghapus tanda progresif sebelum proses pemeriksaan selesai.", "Sampaikan waktu tunggu realistis dan cara perawatan sesuai petunjuk produsen."] },
+      { "type": "image", "src": "Image/modul/Gambar%206.png", "alt": "Ilustrasi informasi teknis lensa dalam modul", "caption": "Gambar 6. Rujuk gambar dan penandaan modul saat melakukan pemeriksaan." },
+      { "type": "callout", "title": "Keluhan pelanggan", "text": "Dengarkan keluhan, catat kapan terjadi, dan arahkan kepada tenaga profesional sesuai prosedur toko. Jangan mendiagnosis atau menyarankan perubahan resep." }
+    ]
+  },
+  {
+    "id": "bab-9-rumus-latihan",
+    "number": 9,
+    "title": "Rumus Ringkas, Glosarium, dan Latihan",
+    "summary": "Gunakan rumus dasar sebagai pengingat dan checklist untuk meninjau proses belajar.",
+    "intro": "Bab penutup merangkum istilah dan rumus dari modul. Gunakan sebagai bahan belajar; penerapan pada pekerjaan nyata tetap mengikuti instruksi dan pemeriksaan profesional.",
+    "sections": [
+      { "type": "table", "headers": ["Yang dihitung", "Rumus ringkas"], "rows": [["Frame PD", "A + DBL"], ["Decentration per mata", "(Frame PD − PD pasien) / 2"], ["Minimum Blank Size (MBS)", "ED + 2 × decentration + 2 mm"], ["Prisma (aturan Prentice)", "Δ = dec (cm) × D"], ["Spherical equivalent (SE)", "SPH + CYL / 2"], ["Perkiraan sag", "s × s × F / (2000 × (n − 1))"], ["Transposisi silinder", "SPH baru = SPH + CYL; tanda CYL berubah; AXIS ± 90°"]] },
+      { "type": "table", "headers": ["Singkatan", "Arti singkat"], "rows": [["A / B", "Lebar / tinggi lensa dalam box frame."], ["DBL / ED", "Jarak antar lensa / diameter efektif."], ["PD / PV / SH", "Jarak pupil / tinggi pupil / tinggi segmen atau fitting."], ["OC / GC", "Pusat optik / pusat geometris."], ["OD / OS", "Mata kanan / mata kiri."], ["SPH / CYL / AXIS / ADD", "Komponen resep sphere, cylinder, arah, dan tambahan dekat."], ["Precal / Rx", "Lensa stok jadi / lensa pesanan sesuai resep."]] },
+      { "type": "heading", "level": 3, "text": "Checklist sebelum serah terima" },
+      { "type": "list", "items": ["Resep kanan dan kiri telah dicocokkan dengan pemeriksaan yang diwajibkan.", "PD dan tinggi fitting tercatat sesuai instruksi.", "Sisi lensa tidak tertukar; lensa duduk baik dan tidak ada kerusakan.", "Tepi aman, frame disetel nyaman, dan coating tidak tergores.", "Pemakai mendapat penjelasan perawatan dan diarahkan untuk meminta bantuan jika tidak nyaman."] },
+      { "type": "callout", "title": "Latihan mandiri", "text": "Coba hitung Frame PD untuk frame A 50 mm dan DBL 20 mm. Lalu, dengan PD 64 mm, hitung decentration per mata. Periksa kembali langkah hitung dan arah sesuai prosedur yang dipelajari." }
     ]
   }
 ]
