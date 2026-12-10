@@ -1,0 +1,662 @@
+[
+    {
+        "id": "angka-001",
+        "moduleId": "angka-optik",
+        "category": "angka",
+        "difficulty": "mudah",
+        "question": "Urutan angka setelah 0.50 dengan kenaikan 0.25 adalah…",
+        "options": [
+          { "id": "a", "text": "0.60" },
+          { "id": "b", "text": "0.75" },
+          { "id": "c", "text": "1.25" },
+          { "id": "d", "text": "0.25" }
+        ],
+        "correctAnswer": "b",
+        "explanation": "Setiap langkah pada urutan ini bertambah 0.25. Jadi, 0.50 + 0.25 = 0.75.",
+        "whyOptions": {
+          "a": "0.60 bukan langkah berikutnya pada urutan kenaikan 0.25.",
+          "c": "1.25 lebih jauh dari satu langkah setelah 0.50.",
+          "d": "0.25 adalah angka sebelumnya, bukan angka sesudah 0.50."
+        },
+        "steps": [
+          "Mulai pada 0.50.",
+          "Tambahkan satu langkah, yaitu 0.25.",
+          "Hasilnya 0.75."
+        ],
+        "tip": "Urutannya: 0.25 → 0.50 → 0.75 → 1.00."
+      },
+      {
+        "id": "angka-002",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Apa angka berikutnya setelah 0.75 jika urutannya bertambah satu langkah 0.25?",
+    "options": [
+      { "id": "a", "text": "0.80" },
+      { "id": "b", "text": "1.00" },
+      { "id": "c", "text": "1.25" },
+      { "id": "d", "text": "0.50" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Setelah 0.75, tambahkan satu langkah 0.25. Hasilnya 1.00, yaitu satu penuh.",
+    "whyOptions": {
+      "a": "0.80 bukan langkah berikutnya pada urutan kenaikan 0.25.",
+      "c": "1.25 lebih jauh dari satu langkah setelah 0.75.",
+      "d": "0.50 adalah angka sebelum 0.75."
+    },
+    "steps": [
+      "Mulai pada 0.75.",
+      "Tambahkan satu langkah sebesar 0.25.",
+      "Hasilnya 1.00."
+    ],
+    "tip": "Urutannya: 0.25 → 0.50 → 0.75 → 1.00."
+  },
+  {
+    "id": "angka-003",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Angka apa yang tepat sebelum 1.50 jika setiap langkah bernilai 0.25?",
+    "options": [
+      { "id": "a", "text": "1.00" },
+      { "id": "b", "text": "1.25" },
+      { "id": "c", "text": "1.75" },
+      { "id": "d", "text": "1.40" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Satu langkah sebelum 1.50 adalah 1.25.",
+    "whyOptions": {
+      "a": "1.00 berjarak dua langkah dari 1.50.",
+      "c": "1.75 adalah angka sesudah 1.50.",
+      "d": "1.40 bukan langkah dalam urutan kenaikan 0.25."
+    },
+    "steps": [
+      "Mulai pada 1.50.",
+      "Mundur satu langkah 0.25.",
+      "Hasilnya 1.25."
+    ],
+    "tip": "Untuk mencari angka sebelumnya, mundur satu kotak pada tangga."
+  },
+  {
+    "id": "angka-004",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Lengkapi urutan ini: 1.00 → 1.25 → ____ → 1.75.",
+    "options": [
+      { "id": "a", "text": "1.30" },
+      { "id": "b", "text": "1.50" },
+      { "id": "c", "text": "1.60" },
+      { "id": "d", "text": "2.00" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Urutan bertambah 0.25 setiap langkah. Setelah 1.25 adalah 1.50, lalu 1.75.",
+    "whyOptions": {
+      "a": "1.30 tidak bertambah 0.25 dari 1.25.",
+      "c": "1.60 bukan langkah setelah 1.25 dalam tangga 0.25.",
+      "d": "2.00 terlalu jauh dan tidak mengisi tempat kosong."
+    },
+    "steps": [
+      "Mulai dari 1.00.",
+      "Naik satu langkah ke 1.25.",
+      "Naik satu langkah lagi ke 1.50.",
+      "Naik satu langkah lagi ke 1.75."
+    ],
+    "tip": "Tambahkan 0.25 satu per satu, jangan melompat."
+  },
+  {
+    "id": "angka-005",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Dalam cara ringkas menghitung langkah pada latihan ini, 50 mewakili angka yang mana?",
+    "options": [
+      { "id": "a", "text": "0.25" },
+      { "id": "b", "text": "0.50" },
+      { "id": "c", "text": "0.75" },
+      { "id": "d", "text": "1.25" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Dalam cara ringkas pada latihan ini, 50 berarti dua langkah 0.25, yaitu 0.50.",
+    "whyOptions": {
+      "a": "0.25 adalah satu langkah, atau 25 dalam cara ringkas.",
+      "c": "0.75 adalah tiga langkah, atau 75 dalam cara ringkas.",
+      "d": "1.25 bukan angka yang diwakili oleh 50."
+    },
+    "steps": [
+      "Satu langkah bernilai 0.25.",
+      "Dua langkah adalah 0.25 + 0.25.",
+      "Hasilnya 0.50, disebut setengah."
+    ],
+    "tip": "Cara ringkas ini hanya alat bantu menghitung langkah: 25 = 0.25, 50 = 0.50, 75 = 0.75."
+  },
+  {
+    "id": "angka-006",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Tiga langkah 0.25 sama dengan berapa?",
+    "options": [
+      { "id": "a", "text": "0.50" },
+      { "id": "b", "text": "0.75" },
+      { "id": "c", "text": "1.00" },
+      { "id": "d", "text": "1.25" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Tiga langkah 0.25 adalah 0.25 + 0.25 + 0.25 = 0.75.",
+    "whyOptions": {
+      "a": "0.50 setara dengan dua langkah 0.25.",
+      "c": "1.00 setara dengan empat langkah 0.25.",
+      "d": "1.25 setara dengan lima langkah 0.25."
+    },
+    "steps": [
+      "Langkah pertama: 0.25.",
+      "Langkah kedua: 0.50.",
+      "Langkah ketiga: 0.75."
+    ],
+    "tip": "Hitung berurutan: 25, 50, 75, 100."
+  },
+  {
+    "id": "angka-007",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Mana urutan yang benar dari angka terkecil ke terbesar?",
+    "options": [
+      { "id": "a", "text": "0.75 → 0.25 → 0.50 → 1.00" },
+      { "id": "b", "text": "0.25 → 0.50 → 0.75 → 1.00" },
+      { "id": "c", "text": "0.50 → 0.25 → 1.00 → 0.75" },
+      { "id": "d", "text": "1.00 → 0.75 → 0.50 → 0.25" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Urutan naik dimulai dari 0.25, kemudian 0.50, 0.75, dan 1.00.",
+    "whyOptions": {
+      "a": "Urutan dimulai dari 0.75, lalu turun ke angka yang lebih kecil.",
+      "c": "0.25 seharusnya muncul sebelum 0.50.",
+      "d": "Itu urutan menurun, bukan dari kecil ke besar."
+    },
+    "steps": [
+      "Bandingkan angka dari yang paling kecil.",
+      "Susun setiap kenaikan sebesar 0.25.",
+      "Urutannya adalah 0.25 → 0.50 → 0.75 → 1.00."
+    ],
+    "tip": "Setiap angka berikutnya satu langkah lebih besar."
+  },
+  {
+    "id": "angka-008",
+    "moduleId": "angka-optik",
+    "category": "perhitungan",
+    "difficulty": "menengah",
+    "question": "Dari 1.50 ke 2.25 ada berapa langkah 0.25?",
+    "options": [
+      { "id": "a", "text": "Dua langkah" },
+      { "id": "b", "text": "Tiga langkah" },
+      { "id": "c", "text": "Empat langkah" },
+      { "id": "d", "text": "Lima langkah" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Perpindahannya adalah 1.50 → 1.75 → 2.00 → 2.25. Ada tiga langkah.",
+    "whyOptions": {
+      "a": "Dua langkah baru mencapai 2.00.",
+      "c": "Empat langkah akan mencapai 2.50.",
+      "d": "Lima langkah akan mencapai 2.75."
+    },
+    "steps": [
+      "Mulai dari 1.50.",
+      "Langkah 1: 1.75.",
+      "Langkah 2: 2.00.",
+      "Langkah 3: 2.25."
+    ],
+    "tip": "Catat setiap angka yang dilewati; jangan menghitung angka awal sebagai langkah."
+  },
+  {
+    "id": "angka-009",
+    "moduleId": "angka-optik",
+    "category": "perhitungan",
+    "difficulty": "menengah",
+    "question": "Berapa selisih angka dari 2.00 ke 3.00 jika dihitung dengan tangga 0.25?",
+    "options": [
+      { "id": "a", "text": "0.25" },
+      { "id": "b", "text": "0.50" },
+      { "id": "c", "text": "0.75" },
+      { "id": "d", "text": "1.00" }
+    ],
+    "correctAnswer": "d",
+    "explanation": "Dari 2.00 ke 3.00 ada empat langkah 0.25, sehingga selisihnya 1.00.",
+    "whyOptions": {
+      "a": "0.25 hanya satu langkah.",
+      "b": "0.50 hanya dua langkah.",
+      "c": "0.75 hanya tiga langkah."
+    },
+    "steps": [
+      "2.00 → 2.25 adalah langkah pertama.",
+      "2.25 → 2.50 adalah langkah kedua.",
+      "2.50 → 2.75 adalah langkah ketiga.",
+      "2.75 → 3.00 adalah langkah keempat.",
+      "Empat langkah 0.25 sama dengan 1.00."
+    ],
+    "tip": "Empat kali 0.25 membentuk 1.00 penuh."
+  },
+  {
+    "id": "angka-010",
+    "moduleId": "angka-optik",
+    "category": "angka",
+    "difficulty": "mudah",
+    "question": "Angka apa yang tepat sebelum 10.00 pada tangga kenaikan 0.25?",
+    "options": [
+      { "id": "a", "text": "9.25" },
+      { "id": "b", "text": "9.50" },
+      { "id": "c", "text": "9.75" },
+      { "id": "d", "text": "10.25" }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Satu langkah 0.25 sebelum 10.00 adalah 9.75.",
+    "whyOptions": {
+      "a": "9.25 berjarak tiga langkah dari 10.00.",
+      "b": "9.50 berjarak dua langkah dari 10.00.",
+      "d": "10.25 adalah satu langkah setelah 10.00."
+    },
+    "steps": [
+      "Mulai dari 10.00.",
+      "Mundur satu langkah sebesar 0.25.",
+      "Hasilnya 9.75."
+    ],
+    "tip": "Mundur satu langkah berarti mengurangi 0.25."
+  },
+  {
+    "id": "angka-011",
+    "moduleId": "angka-optik",
+    "category": "perhitungan",
+    "difficulty": "menengah",
+    "question": "Angka berubah dari 3.50 menjadi 2.75. Berapa besar selisihnya?",
+    "options": [
+      { "id": "a", "text": "0.25" },
+      { "id": "b", "text": "0.50" },
+      { "id": "c", "text": "0.75" },
+      { "id": "d", "text": "1.00" }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Dari 3.50 ke 2.75 ada tiga langkah turun sebesar 0.25. Besar selisihnya 0.75.",
+    "whyOptions": {
+      "a": "0.25 hanya satu langkah.",
+      "b": "0.50 hanya dua langkah.",
+      "d": "1.00 adalah empat langkah."
+    },
+    "steps": [
+      "Mulai dari 3.50.",
+      "Turun ke 3.25.",
+      "Turun ke 3.00.",
+      "Turun ke 2.75.",
+      "Ada tiga langkah; 3 × 0.25 = 0.75."
+    ],
+    "tip": "Saat angka turun, tetap hitung jumlah langkah; selisih di sini menyatakan besar jaraknya."
+  },
+  {
+    "id": "angka-012",
+    "moduleId": "angka-optik",
+    "category": "simulasi-kerja",
+    "difficulty": "menengah",
+    "question": "Pelanggan bertanya berapa jarak angka dari 1.50 ke 2.25. Penjelasan mana yang paling mudah diikuti?",
+    "options": [
+      { "id": "a", "text": "Langsung bilang 0.75 tanpa menunjukkan caranya." },
+      { "id": "b", "text": "Tunjukkan 1.50 → 1.75 → 2.00 → 2.25; tiga langkah 0.25 sama dengan 0.75." },
+      { "id": "c", "text": "Katakan bahwa angka 2.25 adalah 2.25 langkah." },
+      { "id": "d", "text": "Abaikan angka awal dan sebutkan angka akhirnya saja." }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Menunjukkan perpindahan angka membantu orang melihat prosesnya. Tiga langkah masing-masing 0.25 menghasilkan selisih 0.75.",
+    "whyOptions": {
+      "a": "Hasil tanpa proses mungkin belum menjelaskan bagaimana selisih dihitung.",
+      "c": "2.25 adalah nilai akhir, bukan jumlah langkah.",
+      "d": "Angka awal diperlukan untuk menghitung jarak perubahan."
+    },
+    "steps": [
+      "Mulai dari angka awal 1.50.",
+      "Tunjukkan setiap langkah sampai 2.25.",
+      "Hitung tiga langkah.",
+      "Jelaskan bahwa 3 × 0.25 = 0.75."
+    ],
+    "tip": "Jelaskan dengan tenang dan tunjukkan tangga angka. Untuk keputusan resep, ikuti dokumen dan minta bantuan profesional bila perlu."
+},
+{
+  "id": "minus-plus-001",
+      "moduleId": "minus-plus",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Pelanggan memiliki catatan SPH −1.00 dan catatan berikutnya −1.50. Berapa selisih besar nilainya?",
+      "options": [
+        { "id": "a", "text": "0.25 dioptri" },
+        { "id": "b", "text": "0.50 dioptri" },
+        { "id": "c", "text": "1.50 dioptri" },
+        { "id": "d", "text": "2.50 dioptri" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Dari −1.00 ke −1.50 terdapat dua langkah 0.25. Selisih besar nilainya adalah 0.50 dioptri.",
+      "whyOptions": {
+        "a": "Itu hanya satu langkah 0.25, sedangkan di sini ada dua langkah.",
+        "c": "−1.50 adalah nilai akhir, bukan selisih antara kedua angka.",
+        "d": "Angka tersebut berasal dari menjumlahkan besar dua nilai, bukan mencari selisih."
+      },
+      "steps": [
+        "Tulis nilai awal: −1.00.",
+        "Bergerak ke −1.25.",
+        "Bergerak lagi ke −1.50.",
+        "Ada dua langkah; 2 × 0.25 = 0.50 dioptri."
+      ],
+      "tip": "Tanda minus harus tetap dibaca. Jangan menghilangkan tanda saat menyalin resep."
+    },
+    {
+      "id": "selisih-001",
+      "moduleId": "selisih-ukuran",
+      "category": "perhitungan",
+      "difficulty": "mudah",
+      "question": "Ukuran berubah dari 1.50 menjadi 2.25. Berapa selisihnya?",
+      "options": [
+        { "id": "a", "text": "0.25" },
+        { "id": "b", "text": "0.50" },
+        { "id": "c", "text": "0.75" },
+        { "id": "d", "text": "1.25" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "Dari 1.50 ke 2.25 terdapat tiga langkah 0.25. Jadi selisihnya 3 × 0.25 = 0.75.",
+      "whyOptions": {
+        "a": "Itu satu langkah saja.",
+        "b": "Itu dua langkah, tetapi tangga angka di sini memiliki tiga langkah.",
+        "d": "Selisihnya bukan penjumlahan kedua angka."
+      },
+      "steps": [
+        "Mulai dari 1.50.",
+        "Naik ke 1.75.",
+        "Naik ke 2.00.",
+        "Naik ke 2.25.",
+        "Ada tiga langkah: 25 + 25 + 25 = 75, yaitu 0.75."
+      ],
+      "tip": "Patokannya 1.50: 1.75 = 0.25, 2.00 = 0.50, 2.25 = 0.75."
+    },
+    {
+      "id": "sph-001",
+      "moduleId": "sph",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Pada resep, SPH adalah singkatan dari apa?",
+      "options": [
+        { "id": "a", "text": "Sphere" },
+        { "id": "b", "text": "Silinder" },
+        { "id": "c", "text": "Sudut frame" },
+        { "id": "d", "text": "Jarak pupil" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "SPH adalah singkatan dari sphere, yaitu kolom kekuatan sferis pada resep. Nilai dan tandanya harus dibaca bersama.",
+      "whyOptions": {
+        "b": "Silinder berkaitan dengan CYL, bukan SPH.",
+        "c": "SPH bukan ukuran sudut frame.",
+        "d": "Jarak pupil disebut PD."
+      },
+      "steps": [
+        "Cari label SPH pada resep.",
+        "Baca angka dan tanda plus atau minus pada kolom tersebut.",
+        "Jangan tertukar dengan CYL atau AXIS."
+      ],
+      "tip": "SPH dan CYL adalah kolom berbeda. Salin sesuai resep."
+    },
+    {
+      "id": "cyl-001",
+      "moduleId": "cyl",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Jika resep mencantumkan CYL, kolom apa yang biasanya dibaca bersamanya untuk melihat orientasi?",
+      "options": [
+        { "id": "a", "text": "AXIS" },
+        { "id": "b", "text": "Temple" },
+        { "id": "c", "text": "Bridge" },
+        { "id": "d", "text": "Index frame" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "CYL dan AXIS berkaitan pada resep. CYL adalah komponen silindris, sedangkan AXIS menunjukkan orientasinya.",
+      "whyOptions": {
+        "b": "Temple adalah bagian gagang frame.",
+        "c": "Bridge adalah bagian frame di area hidung.",
+        "d": "Indeks lensa bukan kolom orientasi CYL."
+      },
+      "steps": [
+        "Temukan kolom CYL.",
+        "Periksa nilai AXIS yang berkaitan pada baris resep yang sama.",
+        "Jangan menukar nilai CYL dengan angka AXIS."
+      ],
+      "tip": "Ingat: CYL adalah komponen; AXIS adalah arah."
+    },
+    {
+      "id": "axis-001",
+      "moduleId": "axis",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Apa yang dijelaskan oleh angka AXIS pada resep?",
+      "options": [
+        { "id": "a", "text": "Orientasi sudut komponen CYL" },
+        { "id": "b", "text": "Besar kekuatan SPH" },
+        { "id": "c", "text": "Jarak antara kedua pupil" },
+        { "id": "d", "text": "Ketebalan lensa dalam milimeter" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "AXIS menunjukkan orientasi sudut komponen CYL. Angka AXIS adalah arah, bukan ukuran kekuatan lensa.",
+      "whyOptions": {
+        "b": "Kekuatan sferis dicatat pada kolom SPH.",
+        "c": "Jarak pupil dicatat sebagai PD.",
+        "d": "AXIS bukan ukuran ketebalan lensa."
+      },
+      "steps": [
+        "Lihat apakah resep mencantumkan CYL.",
+        "Baca angka AXIS yang terkait dengannya.",
+        "Jangan membaca angka AXIS sebagai nilai minus atau plus."
+      ],
+      "tip": "AXIS = orientasi; CYL = komponen silindris."
+    },
+    {
+      "id": "add-001",
+      "moduleId": "add",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Pada resep tertentu, ADD biasanya menunjukkan informasi apa?",
+      "options": [
+        { "id": "a", "text": "Tambahan kekuatan untuk kebutuhan dekat" },
+        { "id": "b", "text": "Sudut AXIS" },
+        { "id": "c", "text": "Lebar bridge frame" },
+        { "id": "d", "text": "Jarak antara mata kanan dan kiri" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "ADD adalah singkatan dari addition. Pada resep tertentu, nilainya menyatakan tambahan kekuatan untuk kebutuhan dekat.",
+      "whyOptions": {
+        "b": "Sudut dicatat pada kolom AXIS.",
+        "c": "Bridge adalah bagian frame, bukan nilai ADD.",
+        "d": "Jarak pupil disebut PD."
+      },
+      "steps": [
+        "Cari label ADD pada resep.",
+        "Baca nilainya sesuai dokumen.",
+        "Jangan menambahkan nilai ADD sendiri ke kolom lain."
+      ],
+      "tip": "ADD adalah kolom resep tersendiri. Ikuti resep dan arahan profesional."
+    },
+    {
+      "id": "pd-001",
+      "moduleId": "pd",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Apa arti PD pada konteks pengukuran kacamata?",
+      "options": [
+        { "id": "a", "text": "Pupillary distance, yaitu jarak pupil" },
+        { "id": "b", "text": "Power dioptri" },
+        { "id": "c", "text": "Jenis coating" },
+        { "id": "d", "text": "Lebar gagang frame" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "PD adalah pupillary distance. Pengukuran dan pencatatannya perlu mengikuti prosedur yang benar.",
+      "whyOptions": {
+        "b": "Dioptri adalah satuan kekuatan optik, bukan kepanjangan PD.",
+        "c": "PD bukan jenis lapisan lensa.",
+        "d": "Bagian gagang frame disebut temple."
+      },
+      "steps": [
+        "PD merupakan singkatan dari pupillary distance.",
+        "PD dapat dicatat binocular sebagai satu nilai atau monocular secara terpisah.",
+        "Jika ragu terhadap hasil pengukuran, minta bantuan petugas terlatih."
+      ],
+      "tip": "PD berkaitan dengan posisi pupil; catat hasil dengan teliti."
+    },
+    {
+      "id": "resep-001",
+      "moduleId": "membaca-resep",
+      "category": "resep",
+      "difficulty": "menengah",
+      "question": "Pada resep tertulis OD SPH −1.00 dan OS SPH −1.50. Bagaimana membaca OD?",
+      "options": [
+        { "id": "a", "text": "Mata kanan, SPH −1.00" },
+        { "id": "b", "text": "Mata kiri, SPH −1.00" },
+        { "id": "c", "text": "Mata kanan, CYL −1.00" },
+        { "id": "d", "text": "Kedua mata, SPH −1.50" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "OD lazim digunakan untuk mata kanan. Pada contoh, angka SPH di baris OD adalah −1.00.",
+      "whyOptions": {
+        "b": "OS yang lazim digunakan untuk mata kiri.",
+        "c": "Pertanyaan menyebut kolom SPH, bukan CYL.",
+        "d": "−1.50 adalah nilai OS pada contoh, bukan kedua mata."
+      },
+      "steps": [
+        "Cari baris OD.",
+        "OD merujuk pada mata kanan.",
+        "Ikuti kolom SPH pada baris itu: nilainya −1.00."
+      ],
+      "tip": "Baca label mata dan label kolom sebelum menyalin angka."
+    },
+    {
+      "id": "jenis-lensa-001",
+      "moduleId": "jenis-lensa",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Pernyataan mana yang paling tepat tentang lensa progresif?",
+      "options": [
+        { "id": "a", "text": "Memiliki perubahan kekuatan bertahap pada zona pandang berbeda" },
+        { "id": "b", "text": "Selalu hanya untuk satu jarak pandang" },
+        { "id": "c", "text": "Tidak memerlukan resep" },
+        { "id": "d", "text": "Pasti langsung nyaman untuk semua pemakai" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "Secara umum, desain progresif memiliki perubahan kekuatan bertahap pada zona pandang berbeda. Kecocokan dan adaptasi dapat berbeda antar pemakai.",
+      "whyOptions": {
+        "b": "Deskripsi satu kekuatan utama lebih sesuai dengan single vision.",
+        "c": "Pemilihan lensa harus mengikuti resep dan arahan profesional.",
+        "d": "Kenyamanan tidak dapat dijamin sama untuk setiap orang."
+      },
+      "steps": [
+        "Kenali bahwa progresif memiliki zona pandang berbeda.",
+        "Jelaskan desainnya secara netral.",
+        "Jangan menjanjikan semua orang langsung beradaptasi."
+      ],
+      "tip": "Jelaskan fungsi dan proses adaptasi secara jujur, lalu arahkan pertanyaan resep kepada profesional."
+    },
+    {
+      "id": "index-001",
+      "moduleId": "material-index",
+      "category": "produk",
+      "difficulty": "menengah",
+      "question": "Pelanggan bertanya apakah indeks 1.67 selalu lebih baik daripada 1.56. Jawaban paling seimbang adalah…",
+      "options": [
+        { "id": "a", "text": "Tidak selalu; pilihan dipengaruhi resep, frame, material, kebutuhan, dan produk" },
+        { "id": "b", "text": "Ya, indeks tertinggi selalu terbaik untuk semua orang" },
+        { "id": "c", "text": "Ya, karena angka indeks menentukan kualitas penglihatan" },
+        { "id": "d", "text": "Tidak, indeks lensa tidak berkaitan dengan karakteristik material" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "Indeks lebih tinggi dapat membantu mengurangi ketebalan dalam kondisi tertentu, tetapi bukan otomatis pilihan terbaik untuk semua resep atau frame.",
+      "whyOptions": {
+        "b": "Pilihan lensa bergantung pada lebih dari satu faktor.",
+        "c": "Angka indeks sendiri tidak menentukan kualitas penglihatan seseorang.",
+        "d": "Indeks bias merupakan salah satu karakteristik material lensa."
+      },
+      "steps": [
+        "Tanyakan kebutuhan dan aktivitas pelanggan.",
+        "Pertimbangkan resep, ukuran frame, desain, dan pilihan material.",
+        "Jelaskan opsi menurut spesifikasi produk dan arahan profesional."
+      ],
+      "tip": "Hindari janji ketebalan tertentu tanpa perhitungan dan informasi produk."
+    },
+    {
+      "id": "coating-001",
+      "moduleId": "coating",
+      "category": "produk",
+      "difficulty": "menengah",
+      "question": "Pelanggan bertanya apakah lapisan scratch resistance membuat lensa tidak mungkin tergores. Apa jawaban yang tepat?",
+      "options": [
+        { "id": "a", "text": "Lapisan membantu ketahanan terhadap goresan, tetapi lensa tetap dapat tergores" },
+        { "id": "b", "text": "Benar, lensa menjadi kebal terhadap semua goresan" },
+        { "id": "c", "text": "Lapisan itu membuat lensa tidak bisa pecah" },
+        { "id": "d", "text": "Fitur itu adalah istilah lain untuk PD" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "Scratch resistance membantu ketahanan terhadap goresan, tetapi bukan jaminan bahwa lensa tidak dapat tergores.",
+      "whyOptions": {
+        "b": "Itu klaim berlebihan dan tidak tepat.",
+        "c": "Ketahanan gores tidak sama dengan jaminan lensa tidak pecah.",
+        "d": "PD adalah pengukuran jarak pupil."
+      },
+      "steps": [
+        "Jelaskan fungsi coating secara seimbang.",
+        "Hindari kata-kata seperti kebal atau anti-rusak total.",
+        "Sarankan perawatan sesuai petunjuk produsen."
+      ],
+      "tip": "Sampaikan manfaat beserta batasannya."
+    },
+    {
+      "id": "frame-001",
+      "moduleId": "pengukuran-frame",
+      "category": "konsep",
+      "difficulty": "mudah",
+      "question": "Bagian frame yang melintasi area hidung disebut…",
+      "options": [
+        { "id": "a", "text": "Bridge" },
+        { "id": "b", "text": "Temple" },
+        { "id": "c", "text": "AXIS" },
+        { "id": "d", "text": "ADD" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "Bridge adalah bagian frame yang melintasi area hidung. Temple adalah bagian gagang frame.",
+      "whyOptions": {
+        "b": "Temple adalah gagang frame, bukan bagian yang melintasi hidung.",
+        "c": "AXIS adalah orientasi sudut pada resep.",
+        "d": "ADD adalah nilai resep untuk kebutuhan dekat pada resep tertentu."
+      },
+      "steps": [
+        "Bayangkan frame dipakai di wajah.",
+        "Bagian di atas hidung adalah bridge.",
+        "Bagian yang memanjang ke sisi kepala adalah temple."
+      ],
+      "tip": "Bridge berada di area hidung; temple adalah gagang."
+    },
+    {
+      "id": "simulasi-001",
+      "moduleId": "simulasi-toko",
+      "category": "simulasi-kerja",
+      "difficulty": "menengah",
+      "question": "Pelanggan membawa resep yang tulisannya kurang jelas dan meminta Anda menebak angkanya. Apa respons paling aman dan profesional?",
+      "options": [
+        { "id": "a", "text": "Jelaskan bahwa Anda akan meminta petugas profesional memastikan resep sebelum diproses" },
+        { "id": "b", "text": "Tebak angka yang paling mirip agar transaksi cepat" },
+        { "id": "c", "text": "Ubah resep berdasarkan kacamata lama pelanggan" },
+        { "id": "d", "text": "Pilih angka yang paling sering dipakai pelanggan lain" }
+      ],
+      "correctAnswer": "a",
+      "explanation": "Resep yang tidak terbaca tidak boleh ditebak atau diubah. Minta bantuan tenaga profesional atau ikuti prosedur konfirmasi toko.",
+      "whyOptions": {
+        "b": "Menebak resep dapat menyebabkan informasi yang salah.",
+        "c": "Kacamata lama bukan alasan untuk mengubah resep baru.",
+        "d": "Resep pelanggan lain tidak relevan dengan resep orang ini."
+      },
+      "steps": [
+        "Tetap tenang dan dengarkan permintaan pelanggan.",
+        "Jangan menebak atau mengubah angka resep.",
+        "Minta bantuan petugas profesional untuk memastikan informasi."
+      ],
+      "tip": "Anda boleh berkata, “Saya pastikan dulu agar angka resepnya tercatat dengan benar.”"
+    }
+  ]

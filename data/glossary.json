@@ -1,0 +1,127 @@
+[
+  {
+    "term": "SPH",
+    "category": "Resep",
+    "definition": "Singkatan dari sphere. Kolom resep yang mencatat kekuatan sferis dengan tanda plus, minus, atau plano."
+  },
+  {
+    "term": "CYL",
+    "category": "Resep",
+    "definition": "Singkatan dari cylinder. Komponen silindris pada resep yang dibaca bersama nilai AXIS."
+  },
+  {
+    "term": "AXIS",
+    "category": "Resep",
+    "definition": "Angka sudut yang menunjukkan orientasi komponen CYL. AXIS adalah arah, bukan nilai kekuatan minus atau plus."
+  },
+  {
+    "term": "ADD",
+    "category": "Resep",
+    "definition": "Singkatan dari addition. Tambahan kekuatan untuk kebutuhan dekat yang tercantum pada resep tertentu."
+  },
+  {
+    "term": "PD",
+    "category": "Pengukuran",
+    "definition": "Pupillary distance, yaitu jarak pupil yang digunakan dalam penentuan posisi optik lensa."
+  },
+  {
+    "term": "PD binocular",
+    "category": "Pengukuran",
+    "definition": "PD yang mencatat jarak antara pupil kanan dan kiri sebagai satu nilai."
+  },
+  {
+    "term": "PD monocular",
+    "category": "Pengukuran",
+    "definition": "PD yang mencatat jarak ke pupil kanan dan kiri secara terpisah."
+  },
+  {
+    "term": "OD",
+    "category": "Resep",
+    "definition": "Singkatan yang lazim digunakan pada resep untuk mata kanan."
+  },
+  {
+    "term": "OS",
+    "category": "Resep",
+    "definition": "Singkatan yang lazim digunakan pada resep untuk mata kiri."
+  },
+  {
+    "term": "Dioptri",
+    "category": "Dasar optik",
+    "definition": "Satuan yang digunakan untuk menyatakan kekuatan optik lensa. Dalam latihan dasar, perubahan sering ditulis dalam langkah 0.25 dioptri."
+  },
+  {
+    "term": "Plano",
+    "category": "Resep",
+    "definition": "Istilah untuk nilai sferis tanpa kekuatan plus atau minus. Ikuti cara penulisan pada resep dan sistem toko."
+  },
+  {
+    "term": "Single vision",
+    "category": "Jenis lensa",
+    "definition": "Lensa dengan satu kekuatan utama untuk satu kebutuhan jarak sesuai resep."
+  },
+  {
+    "term": "Bifokal",
+    "category": "Jenis lensa",
+    "definition": "Lensa yang memiliki dua zona koreksi; desainnya umumnya menunjukkan batas zona."
+  },
+  {
+    "term": "Progresif",
+    "category": "Jenis lensa",
+    "definition": "Lensa dengan perubahan kekuatan bertahap pada zona pandang berbeda. Pemakai dapat memerlukan penyesuaian dan pemilihan harus mengikuti resep."
+  },
+  {
+    "term": "Indeks lensa",
+    "category": "Material",
+    "definition": "Salah satu sifat optik material. Indeks lebih tinggi dapat membantu mengurangi ketebalan pada situasi tertentu, tetapi bukan selalu pilihan terbaik untuk semua orang."
+  },
+  {
+    "term": "Anti-reflective",
+    "category": "Coating",
+    "definition": "Lapisan yang dirancang untuk membantu mengurangi pantulan permukaan. Kinerja dan perawatan mengikuti spesifikasi produk."
+  },
+  {
+    "term": "UV protection",
+    "category": "Coating",
+    "definition": "Perlindungan terhadap sinar ultraviolet sesuai tingkat dan spesifikasi produk. Periksa informasi produsen sebelum menjelaskan klaim."
+  },
+  {
+    "term": "Blue light filter",
+    "category": "Coating",
+    "definition": "Fitur yang menyaring sebagian rentang cahaya biru sesuai karakteristik produk. Hindari klaim kesehatan yang tidak didukung spesifikasi."
+  },
+  {
+    "term": "Scratch resistance",
+    "category": "Coating",
+    "definition": "Fitur yang membantu ketahanan terhadap goresan. Bukan berarti lensa tidak mungkin tergores."
+  },
+  {
+    "term": "Hydrophobic coating",
+    "category": "Coating",
+    "definition": "Lapisan yang membantu air lebih mudah terlepas dari permukaan pada produk tertentu."
+  },
+  {
+    "term": "Photochromic",
+    "category": "Teknologi lensa",
+    "definition": "Lensa yang berubah tingkat kegelapannya berdasarkan kondisi cahaya sesuai karakteristik produk."
+  },
+  {
+    "term": "Lens width",
+    "category": "Frame",
+    "definition": "Lebar bagian lensa pada frame. Angka ukuran frame harus dibaca mengikuti penandaan produsennya."
+  },
+  {
+    "term": "Bridge",
+    "category": "Frame",
+    "definition": "Bagian frame yang melintasi area hidung."
+  },
+  {
+    "term": "Temple",
+    "category": "Frame",
+    "definition": "Bagian gagang frame yang memanjang ke arah sisi kepala dan telinga."
+  },
+  {
+    "term": "Fitting height",
+    "category": "Pengukuran",
+    "definition": "Ukuran vertikal yang digunakan dalam pemasangan lensa tertentu. Pengukuran dilakukan dengan prosedur dan alat yang sesuai."
+  }
+]

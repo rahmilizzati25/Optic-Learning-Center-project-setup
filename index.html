@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fc">
+  <meta
+    name="description"
+    content="Belajar dasar optik dan latihan kerja Sales Counter Optik secara bertahap."
+  >
+  <title>Optic Learning Center</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/storage.js" defer></script>
+  <script src="js/ai-assistant.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="topbar">
+    <a class="brand" href="#" data-view="dashboard" aria-label="Optic Learning Center, beranda">
+      <span class="brand-mark" aria-hidden="true">OL</span>
+      <span>
+        <strong>Optic Learning Center</strong>
+        <small>Belajar pelan-pelan, memahami dengan yakin</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-label="Buka navigasi"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <button class="nav-link active" type="button" data-view="dashboard">Beranda</button>
+      <button class="nav-link" type="button" data-view="lessons">Modul belajar</button>
+      <button class="nav-link" type="button" data-view="practice">Latihan</button>
+      <button class="nav-link" type="button" data-view="bank-soal">Bank soal</button>
+      <button class="nav-link" type="button" data-view="pocketbook">Buku saku</button>
+      <button class="nav-link" type="button" data-view="progress">Perkembangan</button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <div id="app-status" class="sr-only" role="status" aria-live="polite"></div>
+
+    <button
+      class="ai-launcher"
+      id="open-ai-assistant"
+      type="button"
+      aria-haspopup="dialog"
+    >
+      <span aria-hidden="true">✦</span> Tanya AI
+    </button>
+
+    <section class="view active" id="view-dashboard" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <div>
+          <p class="eyebrow">RUANG BELAJAR PRIBADI</p>
+          <h1 id="welcome-title">Belajar optik, satu langkah setiap kali.</h1>
+          <p class="welcome-copy">
+            Tidak perlu terburu-buru. Pahami konsepnya, coba latihan,
+            lalu ulangi sampai terasa lebih mudah.
+          </p>
+          <button class="button button-primary" type="button" data-view="lessons">
+            Lanjut belajar <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="welcome-illustration" aria-hidden="true">
+          <div class="lens lens-one"></div>
+          <div class="lens lens-two"></div>
+          <div class="number-step">
+            0.25 <span>→</span> 0.50 <span>→</span> 0.75
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">RINGKASAN BELAJAR</p>
+          <h2>Progres Anda</h2>
+        </div>
+        <button class="text-button" type="button" data-view="progress">
+          Lihat detail
+        </button>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Soal dijawab</span>
+          <strong class="stat-value" id="stat-answered">0</strong>
+          <span class="stat-note">Setiap latihan berarti</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Akurasi</span>
+          <strong class="stat-value" id="stat-accuracy">—</strong>
+          <span class="stat-note">Akurasi dari latihan Anda</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Perlu diulang</span>
+          <strong class="stat-value" id="stat-review">0</strong>
+          <span class="stat-note">Bahan belajar berikutnya</span>
+        </article>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MULAI DARI DASAR</p>
+          <h2>Jalur belajar</h2>
+        </div>
+      </div>
+
+      <div id="dashboard-modules" class="module-grid">
+        <p class="loading-note">Memuat modul belajar…</p>
+      </div>
+
+      <aside class="gentle-note">
+        <span class="note-icon" aria-hidden="true">♥</span>
+        <p>
+          <strong>Ingat:</strong> ketelitian lebih penting daripada terburu-buru.
+          Jika jawaban belum tepat, kita pelajari caranya bersama.
+        </p>
+      </aside>
+    </section>
+
+    <section class="view" id="view-lessons" aria-labelledby="lessons-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">VISUAL FIRST · PAHAMI · LATIHAN · ULANGI</p>
+        <h1 id="lessons-title">Modul belajar</h1>
+        <p>
+          Pilih materi. Anda bisa belajar sesuai urutan atau membuka kembali topik tertentu.
+        </p>
+      </div>
+
+      <div id="lesson-list" class="module-list">
+        <p class="loading-note">Memuat materi…</p>
+      </div>
+
+      <article id="lesson-detail" class="lesson-detail" hidden></article>
+    </section>
+
+    <section class="view" id="view-practice" aria-labelledby="practice-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">LATIHAN TANPA TEKANAN</p>
+        <h1 id="practice-title">Pilih cara berlatih</h1>
+        <p>
+          Mulai tanpa timer. Mode ujian dan latihan cepat dapat digunakan saat Anda siap.
+        </p>
+      </div>
+
+      <div id="practice-setup" class="practice-setup">
+        <label class="field-label" for="practice-module">Materi</label>
+        <select id="practice-module" class="select-control">
+          <option value="all">Semua modul — latihan acak</option>
+        </select>
+
+        <div class="mode-grid" role="group" aria-label="Mode latihan">
+          <button class="mode-card selected" type="button" data-mode="practice">
+            <span class="mode-icon" aria-hidden="true">✦</span>
+            <strong>Mode latihan</strong>
+            <span>Periksa jawaban dan pelajari pembahasannya.</span>
+          </button>
+
+          <button class="mode-card" type="button" data-mode="learn">
+            <span class="mode-icon" aria-hidden="true">◉</span>
+            <strong>Mode belajar</strong>
+            <span>Gunakan petunjuk dan pembahasan saat menjawab.</span>
+          </button>
+
+          <button class="mode-card" type="button" data-mode="exam">
+            <span class="mode-icon" aria-hidden="true">□</span>
+            <strong>Mode ujian</strong>
+            <span>Jawab dahulu; pembahasan muncul setelahnya.</span>
+          </button>
+
+          <button class="mode-card" type="button" data-mode="mistakes">
+            <span class="mode-icon" aria-hidden="true">↻</span>
+            <strong>Ulangi kesalahan</strong>
+            <span>Latih lagi soal yang pernah terasa sulit.</span>
+          </button>
+
+          <button class="mode-card" type="button" data-mode="manager">
+            <span class="mode-icon" aria-hidden="true">☏</span>
+            <strong>Mode kepala cabang</strong>
+            <span>Latihan menjelaskan dengan tenang dan profesional.</span>
+          </button>
+
+          <button class="mode-card" type="button" data-mode="quick">
+            <span class="mode-icon" aria-hidden="true">↗</span>
+            <strong>Mode cepat</strong>
+            <span>Bangun refleks secara bertahap, tanpa paksaan waktu.</span>
+          </button>
+        </div>
+
+        <button id="start-practice" class="button button-primary" type="button">
+          Mulai latihan <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div id="quiz-panel" class="quiz-panel" hidden></div>
+    </section>
+
+    <section class="view" id="view-bank-soal" aria-labelledby="bank-soal-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">LATIHAN TAMBAHAN</p>
+        <h1 id="bank-soal-title">Bank soal optik</h1>
+        <p>Latihan soal dan pembahasannya.</p>
+      </div>
+
+      <iframe
+        src="bank_soal_optik.html"
+        title="Bank Soal Optik"
+        class="bank-soal-frame"
+      ></iframe>
+    </section>
+
+    <section class="view" id="view-pocketbook" aria-labelledby="pocketbook-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">RUJUKAN SINGKAT ANDA</p>
+        <h1 id="pocketbook-title">Buku saku optik</h1>
+        <p>
+          Cari istilah saat lupa. Penjelasan dibuat sederhana dan berfokus pada informasi umum.
+        </p>
+      </div>
+
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <span class="sr-only">Cari istilah</span>
+        <input
+          id="glossary-search"
+          type="search"
+          placeholder="Contoh: SPH, PD, progresif…"
+        >
+      </label>
+
+      <div id="glossary-list" class="glossary-list">
+        <p class="loading-note">Memuat buku saku…</p>
+      </div>
+    </section>
+
+    <section class="view" id="view-progress" aria-labelledby="progress-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">KEMAJUAN ANDA, BUKAN PERBANDINGAN</p>
+        <h1 id="progress-title">Perkembangan belajar</h1>
+        <p>
+          Gunakan hasil ini untuk menentukan materi yang sebaiknya diulang.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Soal dijawab</span>
+          <strong class="stat-value" id="progress-answered">0</strong>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Jawaban benar</span>
+          <strong class="stat-value" id="progress-correct">0</strong>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Akurasi keseluruhan</span>
+          <strong class="stat-value" id="progress-accuracy">—</strong>
+        </article>
+      </div>
+
+      <section class="report-card" aria-labelledby="weakness-title">
+        <h2 id="weakness-title">Analisis materi</h2>
+        <p class="muted-copy">
+          Akurasi per modul akan terbentuk setelah Anda berlatih.
+        </p>
+        <div id="module-analysis"></div>
+        <p id="next-priority" class="priority-note"></p>
+      </section>
+
+      <section class="report-card" aria-labelledby="data-title">
+        <h2 id="data-title">Cadangkan progres</h2>
+        <p class="muted-copy">
+          Ekspor progres sebagai JSON untuk memindahkannya ke perangkat lain.
+        </p>
+
+        <div class="button-row">
+          <button id="export-progress" class="button button-secondary" type="button">
+            Ekspor progres
+          </button>
+
+          <label class="button button-secondary file-button">
+            Impor progres
+            <input id="import-progress" type="file" accept="application/json,.json">
+          </label>
+
+          <button id="reset-progress" class="button button-quiet" type="button">
+            Hapus progres
+          </button>
+        </div>
+
+        <p id="data-message" class="muted-copy" role="status"></p>
+      </section>
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        Materi ini untuk pembelajaran dan informasi umum. Jangan mendiagnosis,
+        mengubah resep, atau menggantikan pemeriksaan tenaga profesional.
+      </p>
+    </footer>
+  </main>
+
+  <noscript>
+    <p class="noscript-message">
+      Aktifkan JavaScript agar fitur belajar dapat digunakan.
+    </p>
+  </noscript>
+</body>
+</html>
